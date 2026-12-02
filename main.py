@@ -90,7 +90,7 @@ def choose(b,w,k,sd):
  if len(mv)==1:return mv[0]
  n=(b|w).bit_count()
  if len(TT)>300000:TT.clear()
- LM[0]=8000 if n>16 else 14000 if n>10 else 24000
+ LM[0]=10000 if n>16 else 16000 if n>10 else 30000 if n>6 else 48000
  bs=mv[0];sc=[0]*len(mv);od=list(range(len(mv)))
  for d in range(1,11):
   ND[0]=0;AB[0]=0;al=-MA-1
